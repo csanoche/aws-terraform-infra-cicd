@@ -56,7 +56,7 @@ Internet --> Internet Gateway --> VPC Routing --> Public Subnet --> EC2 Instance
 |Nginx returns the static HTML|`curl http://<EC2-public-ip>`|
 
 #### Prerequisites
-1. Generate SSH key pair and copy the public key path into an input variable into `public_key = file(var.public_key_path)` in the EC2 configuration.
+1. Reference the public key in `public_keys/id_rsa.pub` when creating the EC2 key pair.
 
 #### Troubleshooting
 - EC2 admin user is accessible using a locally generated SSH key pair with the public key registered as an `aws_key_pair` and referenced when the EC2 is launched. The private key remains local in the machine.
